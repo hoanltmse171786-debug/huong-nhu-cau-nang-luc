@@ -1,0 +1,21 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --radius: 1.25rem;
+}
+.container-wide {
+  @apply max-w-6xl mx-auto px-4;
+}
+.glass {
+  background: linear-gradient(180deg, rgba(18,22,28,0.7), rgba(18,22,28,0.55));
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(231,178,75,0.25);
+}
+.gradient-hero {
+  background: radial-gradient(1200px 600px at 10% 0%, rgba(212,163,115,0.12), transparent),
+              radial-gradient(1000px 800px at 100% 0%, rgba(231,178,75,0.15), transparent),
+              linear-gradient(180deg, #0B0E13 0%, #12161C 100%);
+}
